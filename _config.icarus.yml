@@ -1,7 +1,9 @@
 # Version of the configuration file
-version: 5.1.0
-# Icarus theme variant, can be "default" or "cyberpunk"
-variant: cyberpunk
+version: 7.0.0
+# Icarus theme variant: default, cyberpunk, or m3e
+variant: default
+# Use the light appearance for the default variant.
+appearance: light
 # Path or URL to the website's logo
 logo: /img/logo.svg
 # Page metadata configurations
@@ -39,9 +41,6 @@ head:
     # Page title (og:title) (optional)
     # You should leave this blank for most of the time
     title:
-    # Page type (og:type) (optional)
-    # You should leave this blank for most of the time
-    type: blog
     # Page URL (og:url) (optional)
     # You should leave this blank for most of the time
     url:
@@ -63,8 +62,6 @@ head:
     twitter_id:
     # Twitter Site (twitter:site)
     twitter_site:
-    # Google+ profile link (deprecated)
-    google_plus:
     # Facebook admin ID
     fb_admins:
     # Facebook App ID
@@ -137,7 +134,7 @@ article:
   highlight:
     # Code highlight themes
     # https://github.com/highlightjs/highlight.js/tree/master/src/styles
-    theme: tokyo-night-dark
+    theme: github
     # Show copy code button
     clipboard: true
     # Default folding status of the code blocks. Can be "", "folded", "unfolded"

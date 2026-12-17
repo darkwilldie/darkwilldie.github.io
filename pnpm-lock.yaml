@@ -35,6 +35,9 @@ importers:
       hexo-renderer-ejs:
         specifier: ^2.0.0
         version: 2.0.0
+      hexo-renderer-inferno:
+        specifier: 1.0.2
+        version: 1.0.2
       hexo-renderer-markdown-it:
         specifier: ^7.1.1
         version: 7.1.1
@@ -45,8 +48,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       hexo-theme-icarus:
-        specifier: ^6.1.0
-        version: 6.1.1(chokidar@3.6.0)
+        specifier: ^7.0.1
+        version: 7.0.1(chokidar@3.6.0)
       hexo-toc:
         specifier: ^1.1.0
         version: 1.1.0
@@ -1056,9 +1059,11 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  hexo-component-inferno@3.1.2:
-    resolution: {integrity: sha512-AdZKn0C/ss288/sLCri9nGl6bM8m32L2gtP8tATAtIPdS0HVKwmtyA+myGmh5GReTtCJ9fucHvKQTu6s06k20Q==}
+  hexo-component-inferno@5.1.0:
+    resolution: {integrity: sha512-jWlRwCmK848q7uDyJDGU61wdkwWVVls4D3Kmgm7iH/kjBZ4xdhQXtdUEA1g3NwNp8i3jMAfg1NHWFPioOFj7Fw==}
     engines: {node: '>=14'}
+    peerDependencies:
+      hexo: ^7.1.1 || ^8.0.0
 
   hexo-front-matter@4.2.1:
     resolution: {integrity: sha512-sJJI0GNmejYiwBvgnGRKn5V3sbODB4dNPr8jyw2Qp0PRHr4Uuyv8iyxw6WfK3+T7yvzYvJOh+tZ7jnwr2BYARA==}
@@ -1123,8 +1128,8 @@ packages:
     resolution: {integrity: sha512-u4s0ty9Aew6jV+a9oMrXBwhrRpUQ0U8PWM/88a5aHgDru58VY81mVrxOFxs788NAsWQ8OvsJtF5m7mnXoRnSIA==}
     engines: {node: '>=12.13.0'}
 
-  hexo-theme-icarus@6.1.1:
-    resolution: {integrity: sha512-Fh54gMFQWajZaZ/xvUQmshSz+5P7R96O2gdBqeHfvXyRa7pGAgnRTHMuJKba0EocKoZIqaz9paWriaXWq4RAjA==}
+  hexo-theme-icarus@7.0.1:
+    resolution: {integrity: sha512-6fSoScWV0K6Lh/QIZaIL4Kkq88xz14y93LAbwxyavRzuTKZfm0ES2hqbg+0g40IlBab/PppTJw5Y4pNQnIuskw==}
     engines: {node: '>=14'}
 
   hexo-toc@1.1.0:
@@ -3180,7 +3185,7 @@ snapshots:
       resolve: 1.22.11
       tildify: 2.0.0
 
-  hexo-component-inferno@3.1.2(chokidar@3.6.0):
+  hexo-component-inferno@5.1.0(hexo@7.3.0(chokidar@3.6.0)):
     dependencies:
       ajv: 8.18.0
       hexo: 7.3.0(chokidar@3.6.0)
@@ -3191,8 +3196,6 @@ snapshots:
       js-yaml: 4.1.1
       moment: 2.30.1
       semver: 7.7.4
-    transitivePeerDependencies:
-      - chokidar
 
   hexo-front-matter@4.2.1:
     dependencies:
@@ -3292,12 +3295,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hexo-theme-icarus@6.1.1(chokidar@3.6.0):
+  hexo-theme-icarus@7.0.1(chokidar@3.6.0):
     dependencies:
       bulma-stylus: 0.8.0
       deepmerge: 4.3.1
       hexo: 7.3.0(chokidar@3.6.0)
-      hexo-component-inferno: 3.1.2(chokidar@3.6.0)
+      hexo-component-inferno: 5.1.0(hexo@7.3.0(chokidar@3.6.0))
       hexo-log: 4.1.0
       hexo-pagination: 3.0.0
       hexo-renderer-inferno: 1.0.2
@@ -3305,6 +3308,7 @@ snapshots:
       hexo-util: 3.3.0
       inferno: 8.2.3
       inferno-create-element: 8.2.3
+      inferno-server: 8.2.3
       moment: 2.30.1
       semver: 7.7.4
     transitivePeerDependencies:
