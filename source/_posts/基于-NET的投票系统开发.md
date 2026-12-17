@@ -2,8 +2,8 @@
 title: 基于.NET的投票系统开发
 date: 2026-03-30 09:52:17
 tags:
-  - .net
-  - C#
+  - dotnet
+  - blazor
 categories: development
 ---
 <!-- toc -->

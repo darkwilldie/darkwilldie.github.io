@@ -3,9 +3,7 @@ title: 解决vscode中github copilot无法登录的问题
 date: 2024-09-26 17:19:22
 tags:
   - vscode
-  - github-copilot
-  - troubleshooting
-categories: environment
+categories: tools
 ---
 
 <meta name="referrer" content="no-referrer" />

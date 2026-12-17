@@ -2,11 +2,9 @@
 title: Windows包管理器总结
 date: 2024-10-01 16:34:49
 tags:
+  - windows
   - package-manager
-  - winget
-  - chocolatey
-  - scoop
-categories: environment
+categories: tools
 ---
 
 <meta name="referrer" content="no-referrer" />

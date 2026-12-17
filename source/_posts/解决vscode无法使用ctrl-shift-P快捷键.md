@@ -3,9 +3,7 @@ title: 解决vscode无法使用ctrl+shift+P快捷键
 date: 2024-09-23 21:37:54
 tags:
   - vscode
-  - keyboard-shortcut
-  - troubleshooting
-categories: environment
+categories: tools
 ---
 <meta name="referrer" content="no-referrer" />
 

@@ -3,7 +3,7 @@ title: R语言使用命令行参数
 date: 2024-09-18 08:46:29
 tags:
   - r
-categories: coding
+categories: development
 ---
 
 因为用同一个文件对不同数据集画图的时候，每次都改文件内容有点麻烦，而且容易忘，所以有使用命令行参数的需求。

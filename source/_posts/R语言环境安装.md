@@ -3,8 +3,7 @@ title: R语言环境安装
 date: 2024-09-20 09:58:14
 tags:
   - r
-  - installation
-categories: environment
+categories: tools
 ---
 
 # R 安装

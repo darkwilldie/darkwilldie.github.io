@@ -3,9 +3,8 @@ title: 用.lintr禁用R语言linter信息
 date: 2024-10-04 18:32:27
 tags:
   - r
-  - lintr
   - vscode
-categories: environment
+categories: tools
 ---
 <meta name="referrer" content="no-referrer" />
 

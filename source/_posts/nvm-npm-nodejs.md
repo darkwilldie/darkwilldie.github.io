@@ -2,10 +2,8 @@
 title: nvm-npm-nodejs
 date: 2024-10-05 13:02:27
 tags:
-  - nodejs
-  - npm
-  - nvm
-categories: environment
+  - package-manager
+categories: tools
 ---
 
 <meta name="referrer" content="no-referrer" />

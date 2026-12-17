@@ -3,8 +3,7 @@ title: 服务器v2ray代理方法
 date: 2024-10-04 18:37:01
 tags:
   - proxy
-  - v2ray
-categories: environment
+categories: tools
 ---
 
 <!-- toc -->

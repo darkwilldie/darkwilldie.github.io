@@ -3,8 +3,7 @@ title: python脚本与notebook
 date: 2024-10-17 11:19:42
 tags:
   - python
-  - jupyter
-categories: coding
+categories: development
 ---
 
 <!-- toc -->

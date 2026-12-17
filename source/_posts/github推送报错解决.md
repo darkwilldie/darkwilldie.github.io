@@ -2,10 +2,9 @@
 title: github推送报错解决和SSH连接设置
 date: 2024-09-09 09:33:02
 tags:
-  - git
-  - github
   - ssh
-categories: environment
+  - git
+categories: tools
 ---
 
 # 报错

@@ -2,9 +2,8 @@
 title: 交叉熵、KL散度和最大似然估计
 date: 2024-12-24 10:45:01
 tags:
-  - cross-entropy
-  - kl-divergence
-  - maximum-likelihood
+  - loss-function
+  - probability-theory
 categories: math
 ---
 <!-- toc -->

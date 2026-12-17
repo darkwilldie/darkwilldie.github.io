@@ -2,10 +2,9 @@
 title: 解决vscode终端下显示两遍conda环境的问题
 date: 2024-09-20 16:07:17
 tags:
-  - vscode
   - conda
-  - troubleshooting
-categories: environment
+  - vscode
+categories: tools
 ---
 
 # 问题

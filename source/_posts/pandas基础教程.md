@@ -3,8 +3,7 @@ title: pandas基础教程
 date: 2024-09-26 16:02:00
 tags:
   - python
-  - pandas
-categories: coding
+categories: development
 ---
 
 <meta name="referrer" content="no-referrer" />

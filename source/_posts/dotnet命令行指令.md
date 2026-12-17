@@ -3,8 +3,7 @@ title: dotnet命令行指令
 date: 2026-01-07 13:55:45
 tags:
   - dotnet
-  - cli
-categories: coding
+categories: development
 ---
 <!-- toc -->
 # 0. 分清目录

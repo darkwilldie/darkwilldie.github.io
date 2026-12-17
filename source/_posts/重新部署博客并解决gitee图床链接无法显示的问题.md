@@ -3,10 +3,7 @@ title: 重新部署博客并解决gitee图床链接无法显示的问题
 date: 2024-09-15 11:16:02
 tags:
   - hexo
-  - gitee
-  - image-hosting
-  - troubleshooting
-categories: blog
+categories: tools
 ---
 
 <!-- toc -->

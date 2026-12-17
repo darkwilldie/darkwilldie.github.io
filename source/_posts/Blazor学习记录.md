@@ -2,9 +2,9 @@
 title: Blazor/.net Web API 学习记录
 date: 2026-01-06 16:42:38
 tags:
-  - blazor
   - dotnet
-categories: coding
+  - blazor
+categories: development
 ---
 <!-- toc -->
 

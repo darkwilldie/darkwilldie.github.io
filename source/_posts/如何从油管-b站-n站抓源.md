@@ -2,9 +2,7 @@
 title: 如何从油管/b站/n站抓源
 date: 2024-10-05 13:14:34
 tags:
-  - yt-dlp
-  - minyami
-  - video-download
+  - video
 categories: tools
 ---
 

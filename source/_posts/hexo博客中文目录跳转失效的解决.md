@@ -4,7 +4,7 @@ date: 2026-01-08 14:30:00
 tags:
   - hexo
   - table-of-contents
-categories: blog
+categories: tools
 ---
 <!-- toc -->
 

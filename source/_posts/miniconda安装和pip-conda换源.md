@@ -2,10 +2,10 @@
 title: miniconda安装和pip/conda换源
 date: 2024-09-25 21:36:22
 tags:
+  - package-manager
+  - python
   - conda
-  - pip
-  - mirror
-categories: environment
+categories: tools
 ---
 
 <!-- toc -->

@@ -2,10 +2,9 @@
 title: 解决ssh22端口超时和sftp配置
 date: 2024-09-19 21:10:46
 tags:
-  - git
   - ssh
-  - sftp
-categories: environment
+  - git
+categories: tools
 ---
 
 # SSH 22 端口超时问题

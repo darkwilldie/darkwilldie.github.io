@@ -2,9 +2,8 @@
 title: aliyun轻量服务器搭建openclaw
 date: 2026-02-09 11:00:53
 tags:
-  - openclaw
-  - vps
-categories: environment
+  - ssh
+categories: tools
 ---
 <!-- toc -->
 
