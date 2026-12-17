@@ -42,7 +42,7 @@ function dateParts(value) {
 }
 
 function textLength(body) {
-    return body.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '')
+    return body.replace(/<[^>]*>/g, '')
         .replace(/[\s#*_\x60>\-]/g, '').length;
 }
 
@@ -84,7 +84,7 @@ for (const file of markdownFiles(postsDir)) {
         if (new Set(tags).size !== tags.length) errors.push(name + ': duplicate tags');
         for (const tag of tags) if (!knownTags.has(tag)) warnings.push(name + ': new tag ' + tag);
     }
-    const body = source.slice(match[0].length);
+    const body = source.slice(match[0].length).replace(/<!--[\s\S]*?-->/g, '');
     const length = textLength(body);
     const hasMedia = /<(?:img|video|audio|iframe|svg)\b[^>]*>/i.test(body);
     if (!length && !hasMedia) errors.push(name + ': body is empty');
