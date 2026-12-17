@@ -2,11 +2,13 @@
   "name": "hexo-site",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@10",
+  "packageManager": "pnpm@10.30.3",
   "scripts": {
     "build": "hexo generate",
+    "check:links": "node tools/check-links.cjs",
     "clean": "hexo clean",
-    "deploy": "hexo deploy",
+    "generate": "hexo generate",
+    "new": "hexo new",
     "server": "hexo server"
   },
   "hexo": {
@@ -15,9 +17,9 @@
   "dependencies": {
     "hexo": "^7.3.0",
     "hexo-asset-img": "^1.1.0",
-    "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "4.0.0",
     "hexo-generator-index": "^4.0.0",
     "hexo-generator-tag": "^2.0.0",
     "hexo-permalink-pinyin": "^1.1.0",
@@ -30,5 +32,8 @@
     "hexo-theme-terminal": "^1.0.1",
     "hexo-toc": "^1.1.0",
     "markdown-it-toc-done-right": "^4.2.0"
+  },
+  "devDependencies": {
+    "htmlparser2": "10.0.0"
   }
 }

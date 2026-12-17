@@ -1,4 +1,4 @@
-﻿---
+---
 title: 从协方差，特征向量到典型相关分析-CCA
 date: 2024-09-12 21:10:05
 tags:
@@ -106,7 +106,7 @@ i.e.
 
 同样是上面的例子，现在我们需要求的是 BP（Blood Pressure，即 SBP 和 DBP）和 BS（Body Size，即 Height 和 Weight）两个组之间的相关性，应该怎么求呢？
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409150955172.png"/>
+<img src="/img/gitee/202409150955172.png"/>
 
 看图上右边的两个等式，每一组的变量分别乘了对应的系数，得到了新的 BP 和 BS 两个变量。红框圈出的参数（即线性组合）可以进行优化，目的是使这两个新变量之间的相关性最大。
 
@@ -114,7 +114,7 @@ i.e.
 
 原始变量（SBP，DBP 和 Height，Weight）经过求出来的线性组合变换，得到了一个新的变量（BP，BS），新变量称作**典型变量**。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152009905.png"/>
+<img src="/img/gitee/202409152009905.png"/>
 
 ## 如何找到最优线性组合
 
@@ -124,7 +124,7 @@ i.e.
 
 $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152026388.png"/>
+<img src="/img/gitee/202409152026388.png"/>
 
 ### 计算协方差矩阵的乘积
 
@@ -134,7 +134,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 ### 计算乘积$R_x$的特征向量
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152036468.png"/>
+<img src="/img/gitee/202409152036468.png"/>
 
 求出 $R_x$ 的特征向量，作为列向量放入矩阵$v_x$，第一个列向量就是 BP 变量对应的线性组合（第二个列向量是第二组能使 BP 和 BS 相关性最大的**BP 的**线性组合）。
 
@@ -144,7 +144,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 <div>$$R_y=R_{yy}^{-1}R_{yx}R_{xx}^{-1}R_{xy}$$</div>
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152103965.png"/>
+<img src="/img/gitee/202409152103965.png"/>
 
 有特征向量，那么当然也有特征值。特征值代表着什么呢？
 
@@ -160,7 +160,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 不过在统计工具中，这个权重常常需要重新调节以标准化。也就是把 BP 和 BS 两个变量变成标准化的变量 zBP 和 zBS。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152116126.png"/>
+<img src="/img/gitee/202409152116126.png"/>
 
 我们直接在公式中 $\eqref{eq1}$ 进行标准化，在系数上体现为 $c'=\frac{c}{SD}$。
 
@@ -168,7 +168,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 我们也可以先标准化 SBP，DBP，Height 和 Weight。这样等式右边用到的变量就变成了 zSBP，zDBP，zHeight 和 zWeight，导致了不同的系数。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152139990.png"/>
+<img src="/img/gitee/202409152139990.png"/>
 
 <div>$$\begin{aligned}&\mathrm{zBP}=0.477\cdot z\mathrm{SBP}+(-1.331)\cdot z\mathrm{DBP}\\&\mathrm{zBS}=0.510\cdot z\mathrm{Height}+(-1.450)\cdot z\mathrm{Weight}\end{aligned}$$</div>
 
@@ -176,7 +176,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 统计工具还常常会各个变量和求出的线性组合之间的相关性矩阵。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152150730.png"/>
+<img src="/img/gitee/202409152150730.png"/>
 
 |        | zBP   | zBS   |
 | ------ | ----- | ----- |
@@ -194,7 +194,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 >
 > - 在第一组变量中的典型载荷表示了这些变量如何组合以最大化与第二组变量的典型变量的相关性。反过来同理。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152157997.png"/>
+<img src="/img/gitee/202409152157997.png"/>
 
 说人话就是：原始变量和对应的典型变量之间的相关性。
 
@@ -205,7 +205,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 > - 例如，如果第一组变量的某个变量在第二组变量的典型变量上有较高的载荷，那么这个载荷就是一个交叉载荷。
 > - 交叉载荷有助于理解变量如何跨越两组变量，对两组变量的典型变量都有贡献。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152205876.png"/>
+<img src="/img/gitee/202409152205876.png"/>
 
 说人话：原始变量和**不对应**的典型变量之间的关系。
 
@@ -213,7 +213,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 利用第一组线性组合，我们可以得到如下的相关性图。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152213378.png"/>
+<img src="/img/gitee/202409152213378.png"/>
 
 可以看到，**SBP，DBP 与 BP**和**Height，Weight 与 BS**这两组典型载荷都是负相关，有点不符合直觉。实际上，CCA 只找出相关性最大的线性组合，不管这个组合是是正是负。
 
@@ -232,7 +232,7 @@ $R_{yx}$ 仅仅是 $R_{xy}$ 的转置。
 
 我们可以使用第二组特征变量来找到对应的线性组合，但是可能会导致低得多的相关性，因为第二组特征向量算是一种副产品。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409152222004.png"/>
+<img src="/img/gitee/202409152222004.png"/>
 
 在这个例子中，第二组线性组合显示，更大的体重和身高会导致更低的舒张压和收缩压，这显然是不可用的结果。
 

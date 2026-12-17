@@ -1,4 +1,4 @@
-﻿---
+---
 title: 快速傅里叶变换(FFT)
 date: 2024-10-23 08:49:55
 tags:
@@ -71,7 +71,7 @@ $$
 
 也就是说我们把时间函数 $f(t)$ 分解成正弦波和余弦波.
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202410231423927.png"/>
+<img src="/img/gitee/202410231423927.png"/>
 
 如上图所示, $e^{i\theta}$ 的周期为 $2\pi$, 且 $e^{i\theta}$ 的值一定在图中的单位圆上, $\omega$ 相当于 $x$ 值. ($\sin(\theta)$ 和 $\cos(\theta)$ 的周期都是 $2\pi$, 且$\sin(\theta)^2+\cos(\theta)^2=1$)
 

@@ -1,4 +1,4 @@
-﻿---
+---
 title: pandas基础教程
 date: 2024-09-26 16:02:00
 tags:
@@ -79,7 +79,7 @@ Name: Age, dtype: int64
 
 # 如何读写表格数据
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202409261706154.png"/>
+<img src="/img/gitee/202409261706154.png"/>
 
 如下图所示，pandas 支持多种文件格式和数据源，读取使用`read_*`，写入使用`to_*`（`*`代表支持的文件格式，如 csv，html 等）
 

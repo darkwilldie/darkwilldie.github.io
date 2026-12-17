@@ -1,4 +1,4 @@
-﻿---
+---
 title: 重新部署博客并解决gitee图床链接无法显示的问题
 date: 2024-09-15 11:16:02
 tags:
@@ -12,7 +12,7 @@ categories: blog
 <!-- toc -->
 
 ~~说实话我也不知道算不算解决了，但部署上去好像能显示。~~
-<img src="https://gitee.com/dwd1201/image/raw/master/202409120811764.jpg" height=200 width=300/>
+<img src="/img/gitee/202409120811764.jpg" height=200 width=300/>
 
 # 重新部署博客
 
