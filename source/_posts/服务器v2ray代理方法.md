@@ -188,7 +188,7 @@ sudo apt install -y v2ray
 
 ## 6. v2ray版本过低
 
-按照[5.](#5-v2raya-装好了但没有-xray--v2ray-core)的方法安装的是v2ray 4.x版本，v2raya会推荐降级。系统源的v2ray太老了。
+按照[5.](#5-v2raya-装好了但没有-xray-v2ray-core)的方法安装的是v2ray 4.x版本，v2raya会推荐降级。系统源的v2ray太老了。
 
 解决办法
 
