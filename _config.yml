@@ -4,7 +4,7 @@ description: "记录编程实践、数学与机器学习笔记，以及学习和
 keywords: null
 author: dwd
 language: zh-CN
-timezone: ""
+timezone: Asia/Tokyo
 url: "https://darkwilldie.github.io"
 permalink: ":year/:month/:day/:title/"
 permalink_defaults: null

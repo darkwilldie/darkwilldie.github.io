@@ -125,9 +125,9 @@ footer:
     Creative Commons:
       icon: fab fa-creative-commons
       url: https://creativecommons.org/
-    Attribution 4.0 International:
+    Attribution-NonCommercial 4.0 International:
       icon: fab fa-creative-commons-by
-      url: https://creativecommons.org/licenses/by/4.0/
+      url: https://creativecommons.org/licenses/by-nc/4.0/
     Download on GitHub:
       icon: fab fa-github
       url: https://github.com/darkwilldie/darkwilldie.github.io
@@ -153,7 +153,7 @@ article:
       url: https://creativecommons.org/
     Attribution:
       icon: fab fa-creative-commons-by
-      url: https://creativecommons.org/licenses/by/4.0/
+      url: https://creativecommons.org/licenses/by-nc/4.0/
     Noncommercial:
       icon: fab fa-creative-commons-nc
       url: https://creativecommons.org/licenses/by-nc/4.0/
@@ -225,9 +225,9 @@ widgets:
     # Author name
     author: dwd
     # Author title
-    author_title: University student
+    author_title: Research Student at Ochanomizu University
     # Author's current location
-    location: Wuhan, China
+    # location:
     # URL or path to the avatar image
     avatar: /img/gitee/202409151058647.jpg
     # Whether show the rounded avatar image
