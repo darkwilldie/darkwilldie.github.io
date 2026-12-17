@@ -52,6 +52,7 @@ hexo.extend.filter.register('after_post_render', function(data) {
   data.content = optimizeArticleImages(data.content);
   if (data.excerpt) {
     data.excerpt = optimizeArticleImages(data.excerpt);
+    if (!/\sid=["']more["']/.test(data.content)) data.content = '<span id="more"></span>' + data.content;
     return;
   }
   const raw = data.raw || '';
@@ -64,4 +65,3 @@ hexo.extend.filter.register('after_post_render', function(data) {
     if (data.excerpt) data.content = '<span id="more"></span>' + data.content;
   }
 }, 20);
-
