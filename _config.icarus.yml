@@ -229,7 +229,7 @@ widgets:
     # Author's current location
     # location:
     # URL or path to the avatar image
-    avatar: /img/gitee/202409151058647.jpg
+    avatar: /img/optimized/avatar.webp
     # Whether show the rounded avatar image
     avatar_rounded: false
     # Email address for the Gravatar
