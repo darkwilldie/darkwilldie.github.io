@@ -5,23 +5,26 @@ const fs = require('fs');
 const path = require('path');
 const optimizedDir = path.join(hexo.base_dir, 'source', 'img', 'optimized');
 
+const { parseDocument, DomUtils } = require('htmlparser2');
+
 function optimizeArticleImages(html) {
-  return html.replace(/<img\b[^>]*>/gi, tag => {
-    let result = tag.replace(/(\ssrc\s*=\s*)(["'])([^"']+)\2/i, (match, prefix, quote, src) => {
-      const image = /^\/img\/gitee\/(\d+)\.(?:png|jpe?g)$/i.exec(src);
-      if (!image || image[1] === '202409151058647') return match;
+  if (!/<img\b/i.test(html)) return html;
+  const document = parseDocument(html, { withStartIndices: true, withEndIndices: true });
+  const images = DomUtils.findAll(node => node.name === 'img', document.children);
+  // Work backwards so replacing a tag never shifts the next source range.
+  for (const node of images.reverse()) {
+    const attrs = node.attribs;
+    const image = /^\/img\/gitee\/(\d+)\.(?:png|jpe?g)$/i.exec(attrs.src || '');
+    if (image && image[1] !== '202409151058647') {
       const name = image[1] + '.webp';
-      if (!fs.existsSync(path.join(optimizedDir, name))) return match;
-      return prefix + quote + '/img/optimized/' + name + quote;
-    });
-    if (!/\sloading\s*=/i.test(result) && !/\sfetchpriority\s*=\s*["']?high\b/i.test(result)) {
-      result = result.replace(/\s*\/?>$/, ending => ' loading="lazy"' + ending);
+      if (fs.existsSync(path.join(optimizedDir, name))) attrs.src = '/img/optimized/' + name;
     }
-    if (!/\sdecoding\s*=/i.test(result)) {
-      result = result.replace(/\s*\/?>$/, ending => ' decoding="async"' + ending);
-    }
-    return result;
-  });
+    if (!attrs.loading && attrs.fetchpriority !== 'high') attrs.loading = 'lazy';
+    if (!attrs.decoding) attrs.decoding = 'async';
+    html = html.slice(0, node.startIndex) + DomUtils.getOuterHTML(node, { encodeEntities: 'utf8' })
+      + html.slice(node.endIndex + 1);
+  }
+  return html;
 }
 
 // Use complete prose paragraphs so excerpts never split HTML or math expressions.
