@@ -108,7 +108,8 @@ navbar:
     Archives: /archives
     Categories: /categories
     Tags: /tags
-    关于: /about/
+    Topics: /topics/
+    About: /about/
     RSS: /atom.xml
   # Links to be shown on the right of the navigation bar
   links:
