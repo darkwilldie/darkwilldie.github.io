@@ -6,8 +6,6 @@ tags:
 categories: development
 ---
 
-<meta name="referrer" content="no-referrer" />
-
 # 前言
 
 我是 pandas 小白，写这篇博客也是想记录一下自己学习的过程，并且整理遇到的概念，希望能打下一个良好的基础，避免学了忘，忘了学的尴尬处境。本博客参考[pandas 官方文档](https://pandas.pydata.org/docs/getting_started/)

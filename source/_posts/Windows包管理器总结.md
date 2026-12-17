@@ -7,8 +7,6 @@ tags:
 categories: tools
 ---
 
-<meta name="referrer" content="no-referrer" />
-
 这篇[日文 note](https://note.com/woinary/n/n2b4ef236f2ba)关于包管理器是什么，为什么要用 Windows 包管理器，包管理器的比较以及选择，都讲得很详细。我稍微总结一下。
 
 # 包管理器是什么

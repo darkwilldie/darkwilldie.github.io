@@ -168,3 +168,13 @@ pnpm exec hexo <command>
 - 项目脚本使用 `pnpm run <script>`，未注册的 Hexo 命令使用 `pnpm exec hexo <command>`。
 - 不要提交 `package-lock.json`、`npm-shrinkwrap.json` 或 `yarn.lock`；项目唯一的依赖锁文件是 `pnpm-lock.yaml`。
 - 仓库中的部分旧博客文章保留了当时的 npm 示例，那些内容是历史记录，不属于当前项目维护流程。
+
+### 6.4 文章检查
+
+新文章请填写标题、日期和一个分类。分类使用 `biology`、`development`、`diary`、`education`、`machine-learning`、`math` 或 `tools`。标签可为空。优先复用已有标签，新标签会提示检查，确认长期使用后可更新 `tools/check-posts.cjs` 中的列表。
+
+```bash
+pnpm run check:posts
+```
+
+检查会验证文章元数据、分类、正文是否为空以及文章链接是否冲突。正文少于 200 个字符和新标签只产生警告，图片等媒体正文也可通过空正文检查。草稿存放于 `source/_drafts/`，不参与文章检查。CI 在构建前运行此检查，构建后检查站内链接。
