@@ -8,7 +8,7 @@
 
 ### 1.1 安装 Node.js & Git
 确保系统已安装：
-- **Node.js**: [下载地址](https://nodejs.org/) (建议使用 LTS 版本)
+- **Node.js**: [下载地址](https://nodejs.org/)（使用与 CI 一致的 Node.js 22 LTS）
 - **Git**: [下载地址](https://git-scm.com/)
 
 ### 1.2 启用 pnpm
@@ -43,10 +43,10 @@ hexo new "文章标题"
 cd your-blog-folder
 
 # 安装 package.json 中记录的所有依赖
-pnpm install
+pnpm install --frozen-lockfile
 ```
 
-> **注意**：如果安装报错，可能是 Node 版本太新导致不兼容旧插件。建议使用 `nvm` 切换到 Node v14 或 v16。
+> CI 使用 Node.js 22 和项目声明的 pnpm 版本。请统一使用 pnpm 管理依赖和锁文件。
 
 ---
 
@@ -86,11 +86,17 @@ pnpm exec hexo server    # 简写: pnpm exec hexo s
 
 ## 🚀 4. 部署发布
 
-确认本地预览无误后，推送到远程仓库 (GitHub/Vercel 等)：
+确认本地预览无误后，暂存要发布的文件，再提交并推送：
 
-```powershell
-.\deploy.ps1    # 包含git commit，hexo clean 和 hexo deploy
+```bash
+git status
+git diff
+git add -- <要发布的文件>
+git commit -m "描述本次修改"
+git push origin main
 ```
+
+推送 `main` 会触发 `.github/workflows/pages.yml`，按锁文件安装依赖、构建、检查站内链接，再发布至 GitHub Pages。发布结果在仓库的 **Actions → Pages** 中查看。仓库的 **Settings → Pages → Source** 使用 **GitHub Actions**。本地构建后可运行 `pnpm run check:links`。
 
 ---
 
@@ -98,7 +104,67 @@ pnpm exec hexo server    # 简写: pnpm exec hexo s
 
 * **`hexo: command not found`**:
 请改用 `pnpm exec hexo` 执行命令，或先运行 `pnpm add -g hexo-cli` 并执行 `pnpm setup` 后重开终端。
-* **`Deployer not found: git`**:
-说明缺少 Git 部署插件，请执行 `pnpm add hexo-deployer-git`。
 * **页面空白或样式错乱**:
 通常是缓存问题，请务必执行 `pnpm exec hexo clean` 后再重新生成。
+
+---
+
+## 🔧 6. 依赖与项目维护命令
+
+项目统一使用 `pnpm@10.30.3`，版本已同时记录在 `package.json` 和 GitHub Actions 配置中，依赖解析结果记录在 `pnpm-lock.yaml`。日常维护请使用以下命令：
+
+```bash
+# 检查运行环境
+node --version
+pnpm --version
+
+# 按锁文件安装，适合 CI、换电脑或排查环境问题
+pnpm install --frozen-lockfile
+
+# 添加运行时依赖（会同步更新 package.json 和 pnpm-lock.yaml）
+pnpm add <package-name>
+
+# 删除依赖
+pnpm remove <package-name>
+
+# 查看过期依赖，并按需升级
+pnpm outdated
+pnpm update
+
+# 仅更新指定依赖
+pnpm update <package-name>
+
+# 检查依赖安全问题
+pnpm audit
+
+# 查看项目直接依赖
+pnpm list --depth 0
+```
+
+### 6.1 推荐的日常工作流
+
+```bash
+# 新建文章
+pnpm run new -- "文章标题"
+
+# 清理、生成并启动本地预览
+pnpm run clean
+pnpm run build
+pnpm run server
+
+# 需要执行其他 Hexo 子命令时
+pnpm exec hexo <command>
+```
+
+### 6.2 文章图片与更新时间
+
+- 将文章图片放在 `source/img/` 下，正文使用以 `/img/` 开头的路径，并将图片随文章一并提交。
+- 实质修订文章后，可在 front matter 中添加 `updated: YYYY-MM-DD HH:mm:ss`。主题会在修订时间与发布日期不同时显示更新日期。
+- 博客的 Atom 订阅地址为 [atom.xml](https://darkwilldie.github.io/atom.xml)，包含最近 20 篇文章。
+
+### 6.3 迁移后的约定
+
+- 依赖安装使用 `pnpm install`，可复现安装使用 `pnpm install --frozen-lockfile`。
+- 项目脚本使用 `pnpm run <script>`，未注册的 Hexo 命令使用 `pnpm exec hexo <command>`。
+- 不要提交 `package-lock.json`、`npm-shrinkwrap.json` 或 `yarn.lock`；项目唯一的依赖锁文件是 `pnpm-lock.yaml`。
+- 仓库中的部分旧博客文章保留了当时的 npm 示例，那些内容是历史记录，不属于当前项目维护流程。

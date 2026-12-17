@@ -1,4 +1,4 @@
-﻿---
+---
 title: 如何从油管/b站/n站抓源
 date: 2024-10-05 13:14:34
 tags:
@@ -107,7 +107,7 @@ yarn global add minyami
 
 也可以直接在文件管理器中输入 shell 名称（如 cmd 或 powershell），按下回车，就会自动在该目录打开 shell。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202410070934940.png"/>
+<img src="/img/gitee/202410070934940.png"/>
 
 ## 测试网络环境（可选）
 
@@ -163,7 +163,7 @@ minyami 用来下载 nico 生放送的时光机（タイムシフト）、Abema 
 
 直播结束的生放送不要勾选直播。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202410070012515.png"/>
+<img src="/img/gitee/202410070012515.png"/>
 
 复制下来的命令应该类似于：
 

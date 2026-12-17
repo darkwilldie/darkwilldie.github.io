@@ -1,4 +1,4 @@
-﻿---
+---
 title: Windows包管理器总结
 date: 2024-10-01 16:34:49
 tags:
@@ -68,7 +68,7 @@ winget search <AppName>
 
 会显示出相关的结果。
 
-<img src="https://gitee.com/dwd1201/image/raw/master/202410011947940.png"/>
+<img src="/img/gitee/202410011947940.png"/>
 
 我们根据 id 来安装，比如要安装 yt-dlp。
 

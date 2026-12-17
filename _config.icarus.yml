@@ -99,7 +99,7 @@ head:
     # E.g., name=theme-color;content=#123456 => <meta name="theme-color" content="#123456">
     - 'name="referrer";content="no-referrer"'
   # URL or path to the website's RSS atom.xml
-  rss:
+  rss: /atom.xml
 # Page top navigation bar configurations
 navbar:
   # Navigation menu items
@@ -108,7 +108,8 @@ navbar:
     Archives: /archives
     Categories: /categories
     Tags: /tags
-    About: /about
+    关于: /about/
+    RSS: /atom.xml
   # Links to be shown on the right of the navigation bar
   links:
     Download on GitHub:
@@ -143,7 +144,7 @@ article:
   # Whether to show estimated article reading time
   readtime: true
   # Whether to show updated time. For "auto", shows article update time only when page.updated is set and it is different from page.date
-  update_time: true
+  update_time: auto
   # Article licensing block
   licenses:
     Creative Commons:
@@ -227,7 +228,7 @@ widgets:
     # Author's current location
     location: Wuhan, China
     # URL or path to the avatar image
-    avatar: https://gitee.com/dwd1201/image/raw/master/202409151058647.jpg
+    avatar: /img/gitee/202409151058647.jpg
     # Whether show the rounded avatar image
     avatar_rounded: false
     # Email address for the Gravatar
@@ -248,9 +249,6 @@ widgets:
     #   Dribbble:
     #     icon: fab fa-dribbble
     #     url: https://dribbble.com
-    #   RSS:
-    #     icon: fas fa-rss
-    #     url: /
   # Table of contents widget configurations
   - # Where should the widget be placed, left sidebar or right sidebar
     position: left
@@ -291,14 +289,6 @@ widgets:
   - # Where should the widget be placed, left sidebar or right sidebar
     position: left
     type: archives
-  # Google FeedBurner email subscription widget configurations
-  - # Where should the widget be placed, left sidebar or right sidebar
-    position: left
-    type: subscribe_email
-    # Hint text under the email input
-    description:
-    # Feedburner ID
-    feedburner_id: ""
   # Google AdSense unit configurations
   # - # Where should the widget be placed, left sidebar or right sidebar
   #   position: left
@@ -307,16 +297,6 @@ widgets:
   #   client_id: ""
   #   # AdSense AD unit ID
   #   slot_id: ""
-  # Follow.it email subscription widget configurations
-  - # Where should the widget be placed, left sidebar or right sidebar
-    position: left
-    type: followit
-    # Hint text under the email input
-    description:
-    # Subscription form action URL
-    action_url: ""
-    # Feed claiming verification code
-    verification_code: ""
 # Plugin configurations
 # https://ppoffice.github.io/hexo-theme-icarus/categories/Plugins/
 plugins:
