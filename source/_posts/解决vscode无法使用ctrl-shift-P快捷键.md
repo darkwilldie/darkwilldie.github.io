@@ -5,8 +5,6 @@ tags:
   - vscode
 categories: tools
 ---
-<meta name="referrer" content="no-referrer" />
-
 找了vscode和edge的快捷键，没找到冲突，最后参考[CSDN博客](https://blog.csdn.net/muxuen/article/details/135988575)，发现是picgo的快速上传快捷键和vscode的命令面板快捷键冲突了。
 
 <img src="/img/gitee/202409232140714.png"/>

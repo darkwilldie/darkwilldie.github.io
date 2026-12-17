@@ -47,12 +47,6 @@ importers:
       hexo-theme-icarus:
         specifier: ^6.1.0
         version: 6.1.1(chokidar@3.6.0)
-      hexo-theme-landscape:
-        specifier: ^1.0.0
-        version: 1.1.0
-      hexo-theme-terminal:
-        specifier: ^1.0.1
-        version: 1.0.1
       hexo-toc:
         specifier: ^1.1.0
         version: 1.1.0
@@ -60,9 +54,15 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0
     devDependencies:
+      hexo-util:
+        specifier: 4.0.0
+        version: 4.0.0
       htmlparser2:
         specifier: 10.0.0
         version: 10.0.0
+      js-yaml:
+        specifier: 4.1.1
+        version: 4.1.1
 
 packages:
 
@@ -1126,12 +1126,6 @@ packages:
   hexo-theme-icarus@6.1.1:
     resolution: {integrity: sha512-Fh54gMFQWajZaZ/xvUQmshSz+5P7R96O2gdBqeHfvXyRa7pGAgnRTHMuJKba0EocKoZIqaz9paWriaXWq4RAjA==}
     engines: {node: '>=14'}
-
-  hexo-theme-landscape@1.1.0:
-    resolution: {integrity: sha512-nszjixBEiEDZjf7glAGbHg0nKGHZdUDwzFVVdRDeu4FeHfGcY5CZNl9sF4vSligjnD8IwFXpDfx5E+GRmNKvWg==}
-
-  hexo-theme-terminal@1.0.1:
-    resolution: {integrity: sha512-pmMORnlKkDpXGsBjkRkQT2eZkw1pIEzGEh+dDtW/1qV6NIV5B3GlAhCeQdYXvPEvPLhlGg0vkf951XDnkJ9HOw==}
 
   hexo-toc@1.1.0:
     resolution: {integrity: sha512-L8JBefNO826CedkvUqozKHoomaqBgK8/iHjQGpftDRGczBu37pvxjZHIFiMVYCskAOFcCT4l5mdmcIICLVB1aw==}
@@ -3316,10 +3310,6 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
       - supports-color
-
-  hexo-theme-landscape@1.1.0: {}
-
-  hexo-theme-terminal@1.0.1: {}
 
   hexo-toc@1.1.0:
     dependencies:
